@@ -1,0 +1,6 @@
+{
+  "name": "api-calculadora-nominas",
+  "version": "1.0.0",
+  "description": "API REST para cálculo de nómina (IRPF y Seguridad Social España)",
+  "private": true
+}
